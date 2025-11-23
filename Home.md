@@ -17,7 +17,6 @@ Even though it's still in the **very early stages** of development (pre-alpha), 
 
 ### Quick Links
 - [Learning Path – Start Here!](Learning-Path)
-- [Installation & Setup](Learning-Path#1-installation)
 - [Project Setup & IDE](Learning-Path#2-project-setup--ide-choosing)
 - [Basic Examples](Examples)
 - [API Reference](API-Reference)
