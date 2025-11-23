@@ -9,22 +9,34 @@ This guide will take you from zero to running your first PointEngine project in 
 
 ## 1. Installation
 
-### Windows 
-``` bash
-   git clone https://github.com/kltz4074/PointEngine
-   cd PointEngine
-   mkdir build
-   cd build
-   cmake ..
-   cmake --build .. --config Release
-   cd ..
-   start build/PointEngine.exe
+### Windows
+
+```cmd 
+winget install cmake git
 ```
-### Linux / MacOS
+
+### Macos
+
 ```bash
-   git clone https://github.com/kltz4074/PointEngine
-   cd PointEngine
-   cmake .
-   make
-   ./PointEngine
+brew install cmake git
 ```
+
+### Linux
+```bash
+sudo apt install cmake git
+sudo pacman -S cmake git
+```
+
+# 2. Project Setup & IDE
+
+### recommended IDE's:
+
+- vscode (main developer uses it for coding this project)**
+- CLion (clion didn't tested for this project but i think it's ok:3 )
+- nvim/vim (it's just ok ^_-)
+
+### project Setup:
+
+
+
+
