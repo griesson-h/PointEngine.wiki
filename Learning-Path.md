@@ -5,8 +5,7 @@ This guide will take you from zero to running your first PointEngine project in 
 ## Before You Start
 - Make sure you have a working C++17 (or newer) compiler
 - Install CMake 3.26+
-- Have OpenGL drivers and development headers installed
-- (Optional but recommended) Install Git
+- Install Git
 
 ## 1. Installation
 
@@ -21,9 +20,11 @@ This guide will take you from zero to running your first PointEngine project in 
    cd ..
    start build/PointEngine.exe
 ```
-Linux / MacOS:
-   - git clone https://github.com/kltz4074/PointEngine
-   - cd PointEngine
-   - cmake .
-   - make
-   - ./PointEngine
+### Linux / MacOS
+```bash
+   git clone https://github.com/kltz4074/PointEngine
+   cd PointEngine
+   cmake .
+   make
+   ./PointEngine
+```
