@@ -32,11 +32,18 @@ sudo pacman -S cmake git
 ### recommended IDE's:
 
 - vscode (main developer uses it for coding this project)**
-- CLion (clion didn't tested for this project but i think it's ok:3 )
+- CLion (clion didn't tested for this project but i think it's ok)
 - nvim/vim (it's just ok ^_-)
 
 ### project Setup:
 
+1. downloading source code of PointEngine 
+```bash
+git clone https://github.com/kltz4074/PointEngine
+```
 
+2. 
+```bash
 
+```
 
