@@ -44,6 +44,10 @@ git clone https://github.com/kltz4074/PointEngine
 
 2. 
 ```bash
-
+cd PointEngine
+mkdir build
 ```
+
+after this you can build or open this folder from you favorite IDE ;)
+
 
