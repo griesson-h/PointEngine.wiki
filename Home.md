@@ -6,14 +6,13 @@
 [![OpenGL](https://img.shields.io/badge/Graphics-OpenGL-lightgrey.svg)]()
 
 PointEngine is a **lightweight, open-source 3D game engine** written in modern C++ using OpenGL.  
-Even though it's still in the **very early stages** of development (pre-alpha), it already provides a clean, fast, and extensible foundation for building 3D applications and games.
+Even though it's still in the **very early stages** of development, it already provides a fast and extensible foundation for building 3D applications and games.
 
 ### Current Status
-- Core rendering pipeline (OpenGL 4.6 core profile)
-- Basic scene graph & entity-component system
-- GLFW window/input handling
-- GLM math library integration
-- Hot-reloadable asset system (in progress)
+- basic lighting system
+- simple .obj files loading
+- cool component system
+- texture loading
 
 ### Quick Links
 - [Learning Path – Start Here!](Learning-Path)
