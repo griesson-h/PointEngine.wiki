@@ -7,7 +7,7 @@ this guide will guide you how to build & run PointEngine
 - Install CMake 3.26+
 - Install Git
 
-## 1. Installation
+## 1. Installation dependencies
 
 ### Windows
 
@@ -40,10 +40,6 @@ sudo pacman -S cmake git
 1. downloading source code of PointEngine 
 ```bash
 git clone https://github.com/kltz4074/PointEngine
-```
-
-2. 
-```bash
 cd PointEngine
 mkdir build
 ```
@@ -62,4 +58,6 @@ cd ..
 start build/PointEngine.exe # for windows
 ./build/PointEngine # for linux or macOS
 ```
+
+## and if all right the game will run :)
 
