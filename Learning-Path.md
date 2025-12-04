@@ -49,5 +49,17 @@ mkdir build
 ```
 
 after this you can build or open this folder from you favorite IDE ;)
+ 
+3. building 
+```bash
+cmake ..
+cmake --build .. --config Release
+```
 
+4. running
+```bash
+cd ..
+start build/PointEngine.exe # for windows
+./build/PointEngine # for linux or macOS
+```
 
