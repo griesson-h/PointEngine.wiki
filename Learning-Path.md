@@ -37,7 +37,7 @@ sudo pacman -S cmake git
 
 ### project Setup:
 
-1. downloading source code of PointEngine 
+### 1. downloading source code of PointEngine 
 ```bash
 git clone https://github.com/kltz4074/PointEngine
 cd PointEngine
@@ -46,13 +46,13 @@ mkdir build
 
 after this you can build or open this folder from you favorite IDE ;)
  
-3. building 
+### 3. building 
 ```bash
 cmake ..
 cmake --build .. --config Release
 ```
 
-4. running
+### 4. running
 ```bash
 cd ..
 start build/PointEngine.exe # for windows
