@@ -1,6 +1,6 @@
 # Learning Path – How to Get Started with PointEngine
 
-This guide will take you from zero to running your first PointEngine project in just a few steps.
+this guide will guide you how to build & run PointEngine 
 
 ## Before You Start
 - Make sure you have a working C++17 (or newer) compiler
