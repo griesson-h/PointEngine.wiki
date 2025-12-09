@@ -48,6 +48,7 @@ after this you can build or open this folder from you favorite IDE ;)
  
 ### 3. building 
 ```bash
+cd build
 cmake ..
 cmake --build .. --config Release
 ```
