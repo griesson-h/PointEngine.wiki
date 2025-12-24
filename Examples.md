@@ -79,4 +79,4 @@ mikuPlush->model.setupMesh();
 AddGameObject(mikuPlush); 
 ```
 ## Congratulations! You made your first object, cool ain't it?
-[Previous page](../Learning-Path) [Continue](../API-Reference)
+[Previous page](Learning-Path) [Continue](API-Reference)

@@ -64,5 +64,5 @@ start PointEngine.exe # for windows
 ```
 
 ## And if you've done everything right the game will run :)
-[Previous page](..) [Continue](../Examples)
+[Previous page](Home) [Continue](Examples)
 
